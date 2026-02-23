@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div id="game-container">
+  <div id="start-screen" class="screen">
+    <h1>✨ Math Adventure ✨</h1>
+    <p>พิชิตโจทย์ ม.4 สุดน่ารัก</p>
+    <button onclick="startGame()">เริ่มเล่นเกมเลย!</button>
+  </div>
+
+  <div id="game-screen" class="screen" style="display:none;">
+    <div class="header">
+      <div id="timer">⏳ เวลา: 20</div>
+      <div id="score">คะแนน: 0</div>
+    </div>
+    <div id="level-badge">ระดับ: ง่าย</div>
+    <div id="question-box">
+      <div id="math-symbol-bg">∫ √ ∂</div>
+      <h2 id="question-text">โจทย์กำลังมา...</h2>
+    </div>
+    <div id="options-container"></div>
+  </div>
+
+  <div id="result-screen" class="screen" style="display:none;">
+    <h1>🎉 จบเกมแล้ว! 🎉</h1>
+    <p id="final-score">คุณทำได้: 0 คะแนน</p>
+    <button onclick="startGame()">เล่นอีกครั้ง 🔄</button>
+  </div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
